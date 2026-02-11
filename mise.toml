@@ -1,0 +1,14 @@
+[tools]
+rust = "1.93.0"
+
+[tasks.run]
+description = "Run models-dev TUI"
+run = "cargo run"
+
+[tasks.lint]
+description = "Run clippy with denied warnings"
+run = "cargo clippy --all-targets --all-features -- -D warnings"
+
+[tasks.test]
+description = "Run project tests"
+run = "cargo test"
